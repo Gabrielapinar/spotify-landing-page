@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contato - Spotify</title>
+  <link rel="icon" href="logospotify.png" type="logospotify/png">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #000000;
+      color: white;
+      padding: 0;
+      margin: 0;
+    }
+    header {
+      background-color: rgb(23, 22, 22); 
+      color: white;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 40px;
+      font-family: Arial, sans-serif;
+      width: 100%;
+      box-sizing: border-box;
+    }
+    .logo {
+      font-size: 24px;
+      font-weight: bold;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin-left: 20px;
+      font-weight: bold;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+    .logo-area {
+      display: flex;
+      align-items: center;
+    }
+    .logo-area img {
+      margin-right: 10px;
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+    }
+    .contato {
+      padding: 50px 20px;
+      text-align: center;
+      max-width: 800px;
+      margin: 0 auto;
+    }
+    .contato h1 {
+      font-size: 32px;
+      margin-bottom: 20px;
+    }
+    .contato p {
+      font-size: 18px;
+      line-height: 1.6;
+      margin-bottom: 20px;
+    }
+    form {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      background-color: #333;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    }
+    input, textarea {
+      width: 100%;
+      padding: 10px;
+      margin: 10px 0;
+      border: 1px solid #1DB954;
+      border-radius: 4px;
+      background-color: #1c1c1c;
+      color: white;
+      font-size: 16px;
+    }
+    input:focus, textarea:focus {
+      border-color: #1DB954;
+      outline: none;
+    }
+    button {
+      padding: 15px 30px;
+      font-size: 18px;
+      border: none;
+      border-radius: 30px;
+      background-color: #1DB954;
+      color: white;
+      cursor: pointer;
+      margin-top: 20px;
+    }
+    button:hover {
+      background-color: #1AA34A;
+    }
+    footer {
+      padding: 20px;
+      text-align: center;
+      margin-top: 30px;
+    }
+
+    footer p {
+      color: rgb(70, 67, 67);
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo-area">
+      <img src="logospotify.png" alt="Logo Spotify">
+      <div class="logo">Spotify</div>
+    </div>
+    <nav>
+      <a href="home.html">Home</a>
+      <a href="sobre.html">Sobre</a>
+      <a href="contato.html">Contato</a>
+    </nav>
+  </header>
+  <section class="contato">
+    <h1>Entre em Contato</h1>
+    <p>Se você tiver alguma dúvida, sugestão ou feedback, ficaremos felizes em ouvir você!</p>
+    <form action="#" method="POST">
+      <input type="text" name="nome" placeholder="Seu nome" required>
+      <input type="email" name="email" placeholder="Seu e-mail" required>
+      <textarea name="mensagem" rows="5" placeholder="Sua mensagem..." required></textarea>
+      <button type="submit">Enviar</button>
+    </form>
+  </section>
+  <footer>
+    <p>&copy; 2025 Spotify. Todos os Direitos Reservados.</p>
+  </footer>
+</body>
+</html>
